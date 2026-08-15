@@ -6,7 +6,7 @@
 /*   By: jzampier <jzampier@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/05 19:54:20 by jzampier          #+#    #+#             */
-/*   Updated: 2026/08/15 04:49:59 by jzampier         ###   ########.fr       */
+/*   Updated: 2026/08/15 05:43:18 by jzampier         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@
 
 char		*get_next_line(int fd);
 char		*append_buffer(char *buffer, char *internal_buffer);
-static char	*read_file(int fd, char *buffer);
 char		*extract_line(char *buffer);
 char		*get_rest(char *buffer);
 int			ft_strlen(char const *str);
