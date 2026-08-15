@@ -1,2 +1,1 @@
-cc -Wall -Wextra -Werror get_next_line_utils.c get_next_line.c
-cc -Wall -Wextra -Werror get_next_line_utils.c get_next_line.c
+cc -Wall -Wextra -Werror -g -D BUFFER_SIZE=42 *.c
